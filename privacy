@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de Confidentialité — SwissTools</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Comfortaa', Arial, Helvetica, sans-serif; line-height: 1.65; max-width: 820px; margin: 40px auto; padding: 0 20px; color: #161616; background: #FFFFFF; }
+        h1 { color: #000091; border-bottom: 3px solid #000091; padding-bottom: 10px; }
+        h2 { color: #0A1F44; margin-top: 28px; }
+        .alert { background: #E8EDFF; border-left: 4px solid #000091; padding: 14px 16px; margin: 20px 0; border-radius: 4px; }
+        code { background: #F1F5F9; padding: 2px 6px; border-radius: 4px; font-size: 0.92em; }
+        a { color: #000091; }
+        hr { border: none; border-top: 2px solid #E8EDFF; margin: 48px 0 36px; }
+    </style>
+</head>
+<body>
+    <h1>Politique de Confidentialité — SwissTools</h1>
+    <p><strong>Éditeur :</strong> ITNUM &nbsp;|&nbsp; <strong>Dernière mise à jour :</strong> 29 décembre 2026</p>
+
+    <div class="alert">
+        <strong>Fonctionnement 100 % hors-ligne :</strong> ITNUM ne collecte, ne stocke, ne partage et ne vend aucune donnée personnelle ni aucun fichier utilisateur.<br><br>
+        <a href="#en">Version anglaise ci-dessous / English version below ↓</a>
+    </div>
+
+    <h2>1. Principe général</h2>
+    <p><strong>SwissTools</strong> est une application Windows de conversion et de manipulation de fichiers fonctionnant 100 % hors-ligne. ITNUM ne collecte, ne stocke, ne partage et ne vend aucune donnée personnelle ni aucun fichier utilisateur.</p>
+
+    <h2>2. Données collectées</h2>
+    <p>Aucune. SwissTools :</p>
+    <ul>
+        <li>n'effectue aucune connexion Internet et n'envoie aucune donnée à des serveurs externes (le module réseau <code>QtNetwork</code> est exclu de l'application) ;</li>
+        <li>ne contient aucun outil de télémétrie, d'analyse d'audience, de publicité ou de suivi ;</li>
+        <li>ne nécessite ni compte utilisateur, ni authentification.</li>
+    </ul>
+
+    <h2>3. Accès et traitement des fichiers locaux</h2>
+    <p>SwissTools accède uniquement aux fichiers et dossiers que vous sélectionnez (boîte de dialogue Windows ou glisser-déposer) afin d'effectuer les opérations demandées (conversion, compression, fusion, découpage, archivage/chiffrement local).</p>
+    <ul>
+        <li>Tout le traitement est réalisé localement sur votre ordinateur (y compris l'audio/vidéo via le binaire <code>ffmpeg.exe</code> embarqué, restreint au protocole local <code>file</code>).</li>
+        <li>Les fichiers originaux ne sont pas écrasés par défaut.</li>
+        <li>Les fichiers temporaires éventuellement créés lors d'une conversion ou d'une extraction sont enregistrés localement dans le dossier temporaire de votre session Windows puis supprimés.</li>
+    </ul>
+
+    <h2>4. Partage avec des tiers</h2>
+    <p>Aucune donnée n'est transmise à des tiers.</p>
+
+    <h2>5. Sécurité</h2>
+    <p>Les archives exploitées bénéficient de protections contre les chemins malveillants (Zip Slip), les liens symboliques, les noms réservés Windows et les bombes de décompression. Le chiffrement d'archives (AES-256) est effectué intégralement en local ; aucun mot de passe n'est enregistré ni transmis.</p>
+
+    <h2>6. Protection des enfants</h2>
+    <p>L'application ne collecte aucune donnée personnelle et convient à tout public.</p>
+
+    <h2>7. Modifications</h2>
+    <p>Cette politique pourra être mise à jour si les fonctionnalités de l'application évoluent. La date de dernière mise à jour sera alors modifiée en haut de cette page.</p>
+
+    <h2>8. Contact</h2>
+    <p>Pour toute question relative à cette politique de confidentialité, merci d'ouvrir une Issue sur le dépôt GitHub public du projet SwissTools (aucune adresse e-mail personnelle n'est publiée).</p>
+
+    <hr>
+
+    <section id="en" lang="en">
+        <h1>Privacy Policy — SwissTools</h1>
+        <p><strong>Publisher:</strong> ITNUM &nbsp;|&nbsp; <strong>Last updated:</strong> December 29, 2026</p>
+
+        <h2>1. Overview</h2>
+        <p><strong>SwissTools</strong> is a fully offline Windows file conversion and utility application. ITNUM does not collect, store, share, or sell any personal data or user files.</p>
+
+        <h2>2. Data Collection</h2>
+        <p>None. SwissTools:</p>
+        <ul>
+            <li>makes no internet connections and sends no data to external servers (the <code>QtNetwork</code> module is excluded from the build);</li>
+            <li>includes no telemetry, analytics, advertising, or tracking tools;</li>
+            <li>requires no user account or login.</li>
+        </ul>
+
+        <h2>3. Local File Access and Processing</h2>
+        <p>SwissTools only accesses the files and folders you explicitly select (via standard Windows file dialogs or drag-and-drop) to perform the requested actions (conversion, compression, merging, splitting, archiving, or local encryption).</p>
+        <ul>
+            <li>All processing takes place locally on your device (including audio/video processing via the bundled <code>ffmpeg.exe</code> binary, restricted to the local <code>file</code> protocol).</li>
+            <li>Original files are not overwritten by default.</li>
+            <li>Any temporary files created during conversion or extraction are stored locally in your user temporary folder and deleted afterwards.</li>
+        </ul>
+
+        <h2>4. Third-Party Sharing</h2>
+        <p>No data is shared with third parties.</p>
+
+        <h2>5. Security</h2>
+        <p>Archive extraction includes local protections against directory traversal attacks (Zip Slip), symbolic links, reserved Windows filenames, and decompression bombs. AES-256 archive encryption is performed entirely offline; no passwords are stored or transmitted.</p>
+
+        <h2>6. Children's Privacy</h2>
+        <p>SwissTools does not collect any personal information and is suitable for all ages.</p>
+
+        <h2>7. Changes to This Policy</h2>
+        <p>This policy may be updated if the application's features change. The "Last updated" date at the top of this page will be revised accordingly.</p>
+
+        <h2>8. Contact</h2>
+        <p>For any questions regarding this privacy policy, please open an issue on the public SwissTools GitHub repository (no personal email address is published).</p>
+    </section>
+</body>
+</html>
