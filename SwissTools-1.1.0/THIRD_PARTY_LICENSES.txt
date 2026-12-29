@@ -1,0 +1,44 @@
+SwissTools — Licences des bibliothèques tierces incluses
+==========================================================
+
+SwissTools utilise les bibliothèques open-source suivantes :
+
+1. PySide6-Essentials (Qt for Python) — LGPL v3
+   https://doc.qt.io/qtforpython-6/
+
+2. PyMuPDF (MuPDF) — AGPL v3
+   https://pymupdf.readthedocs.io/
+
+3. pdf2docx — GPL v3
+   https://github.com/ArtifexSoftware/pdf2docx
+
+4. FFmpeg (via imageio-ffmpeg) — LGPL v2.1+ / GPL v2+
+   https://ffmpeg.org/
+
+5. Pillow (PIL Fork) — MIT-CMU
+   https://python-pillow.org/
+
+6. python-docx — MIT
+   https://python-docx.readthedocs.io/
+
+7. openpyxl — MIT
+   https://openpyxl.readthedocs.io/
+
+8. Python-Markdown — BSD-3-Clause
+   https://python-markdown.github.io/
+
+9. pillow-heif — BSD-3-Clause
+   https://github.com/bigcat88/pillow_heif
+
+10. py7zr — LGPL v2.1+
+    https://github.com/miurahr/py7zr
+
+11. Police Comfortaa (Google Fonts) — SIL Open Font License 1.1
+    https://fonts.google.com/specimen/Comfortaa
+
+12. pyzipper — MIT
+    https://github.com/danifus/pyzipper
+
+Conformément aux licences AGPL/GPL/LGPL ci-dessus, toute distribution publique
+de l'application doit conserver cet avis et mettre le code source complet à
+disposition des utilisateurs (par exemple via un dépôt GitHub public).
